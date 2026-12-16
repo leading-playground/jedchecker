@@ -22,27 +22,33 @@
         "siteDescription": "JED Checker · Joomla 6"
       }
     },
-    "content": {
-      "categories": [
-        {
-          "key": "guides",
-          "title": "Playground guides",
-          "alias": "playground-guides",
-          "language": "en-GB"
-        }
-      ],
-      "articles": [
-        {
-          "key": "guide",
+    "overlays": [
+      {
+        "key": "guide",
+        "kind": "module",
+        "element": "mod_custom",
+        "clientId": 0,
+        "match": {
+          "title": "Check a sample Joomla extension"
+        },
+        "fields": {
           "title": "Check a sample Joomla extension",
-          "alias": "jedchecker-guide",
-          "language": "en-GB",
-          "category": "guides",
-          "introtext": "<p class=\"lead\">The greeting module has a missing update server. Can you find it in the report?</p><p><a class=\"btn btn-primary\" href=\"../../../site/assets/mod_greeting.zip\" download=\"mod_greeting.zip\">Download sample ZIP</a> <a class=\"btn btn-outline-primary\" href=\"administrator/index.php?option=com_jedchecker&amp;view=uploads\">Open JED Checker</a></p><ol><li class=\"mb-2\">Download <strong>mod_greeting.zip</strong> and open JED Checker.</li><li class=\"mb-2\">Choose the ZIP in the upload form and select <strong>Submit</strong>. When the upload finishes, select <strong>Check</strong> in the toolbar.</li><li class=\"mb-2\">Open <strong>Update Server Requirement</strong>. The report points to the missing <code>&lt;updateservers&gt;</code> section in <code>mod_greeting.xml</code>.</li><li>Select <strong>Clear</strong> before checking another package.</li></ol><p class=\"alert alert-info\">JED Checker inspects the archive in your browser. This exercise does not install the sample or submit it to the Joomla Extensions Directory.</p>",
-          "featured": true,
-          "home": true
+          "position": "main-top",
+          "showtitle": 0,
+          "published": 1,
+          "assignment": 0,
+          "content": "<h1 class=\"h2\">Check a sample Joomla extension</h1><p class=\"lead\">The greeting module has a missing update server. Can you find it in the report?</p><p class=\"d-flex flex-wrap gap-2\"><a class=\"btn btn-primary\" href=\"../../../site/assets/mod_greeting.zip\" download=\"mod_greeting.zip\">Download sample ZIP</a> <a class=\"btn btn-outline-primary\" href=\"administrator/index.php?option=com_jedchecker&amp;view=uploads\">Open JED Checker</a></p><ol><li class=\"mb-2\">Download <strong>mod_greeting.zip</strong> and open JED Checker.</li><li class=\"mb-2\">Choose the ZIP in the upload form and select <strong>Submit</strong>. When the upload finishes, select <strong>Check</strong> in the toolbar.</li><li class=\"mb-2\">Open <strong>Update Server Requirement</strong>. The report points to the missing <code>&lt;updateservers&gt;</code> section in <code>mod_greeting.xml</code>.</li><li>Select <strong>Clear</strong> before checking another package.</li></ol><p class=\"alert alert-info\">JED Checker inspects the archive in your browser. This exercise does not install the sample or submit it to the Joomla Extensions Directory.</p>"
         }
-      ]
-    }
+      },
+      {
+        "key": "statistics",
+        "kind": "plugin",
+        "folder": "system",
+        "element": "stats",
+        "fields": {
+          "enabled": 0
+        }
+      }
+    ]
   }
 }

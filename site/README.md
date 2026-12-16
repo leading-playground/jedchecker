@@ -4,7 +4,7 @@
 
 ## Try it
 
-1. Choose **Site** and download the [greeting module](assets/mod_greeting.zip). Choose **Open JED Checker** in the article.
+1. Choose **Site** and download the [greeting module](assets/mod_greeting.zip). Choose **Open JED Checker** in the guide.
 2. Select the ZIP, press **Submit**, then choose **Check** in the toolbar.
 3. Open **Update Server Requirement**. The sample intentionally omits the `<updateservers>` section in its manifest so the report points to `mod_greeting.xml`.
 4. Choose **Clear** to remove the sample before checking your own archive. Scanning the file does not install it or submit it to the Joomla Extensions Directory.

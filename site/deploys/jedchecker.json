@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "jedchecker",
+  "title": "JED Checker",
+  "joomla": [
+    "6"
+  ],
+  "prebuild": true,
+  "configuration": {
+    "siteName": "JED Checker demo",
+    "initialPath": "/administrator/index.php?option=com_jedchecker&view=uploads",
+    "extensions": [
+      {
+        "url": "https://github.com/joomla-extensions/jedchecker/releases/download/3.4.0/jedchecker-3.4.0.zip",
+        "sha256": "e6592d21456f4fb89cc84620d65d548167fbb399e241d2287c7e5a58f10151c4"
+      }
+    ],
+    "template": {
+      "element": "cassiopeia",
+      "params": {
+        "siteTitle": "Check Lab",
+        "siteDescription": "JED Checker · Joomla 6"
+      }
+    },
+    "content": {
+      "categories": [
+        {
+          "key": "guides",
+          "title": "Playground guides",
+          "alias": "playground-guides",
+          "language": "en-GB"
+        }
+      ],
+      "articles": [
+        {
+          "key": "guide",
+          "title": "Check a sample Joomla extension",
+          "alias": "jedchecker-guide",
+          "language": "en-GB",
+          "category": "guides",
+          "introtext": "<p class=\"lead\">The greeting module has a missing update server. Can you find it in the report?</p><p><a class=\"btn btn-primary\" href=\"../../../site/assets/mod_greeting.zip\" download=\"mod_greeting.zip\">Download sample ZIP</a> <a class=\"btn btn-outline-primary\" href=\"administrator/index.php?option=com_jedchecker&amp;view=uploads\">Open JED Checker</a></p><ol><li class=\"mb-2\">Download <strong>mod_greeting.zip</strong> and open JED Checker.</li><li class=\"mb-2\">Choose the ZIP in the upload form and select <strong>Submit</strong>. When the upload finishes, select <strong>Check</strong> in the toolbar.</li><li class=\"mb-2\">Open <strong>Update Server Requirement</strong>. The report points to the missing <code>&lt;updateservers&gt;</code> section in <code>mod_greeting.xml</code>.</li><li>Select <strong>Clear</strong> before checking another package.</li></ol><p class=\"alert alert-info\">JED Checker inspects the archive in your browser. This exercise does not install the sample or submit it to the Joomla Extensions Directory.</p>",
+          "featured": true,
+          "home": true
+        }
+      ]
+    }
+  }
+}

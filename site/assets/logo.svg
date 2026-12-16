@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <title>JED Checker</title>
+  <rect width="48" height="48" rx="12" fill="#3b287e"/>
+  <g fill="none" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round">
+    <path stroke="#fff" d="M31 38H13V10h15l7 7v4m-8-11v8h8M19 18h2m-2 6h5"/>
+    <path stroke="#91f5c3" d="m23 30 5 5 11-12"/>
+  </g>
+</svg>

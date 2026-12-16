@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "publicUrl": "https://jedchecker.leading.name/",
+  "brand": {
+    "name": "Check Lab",
+    "title": "JED Checker · Joomla Playground",
+    "description": "Check a Joomla extension ZIP against Joomla Extensions Directory rules and explore the report in JED Checker.",
+    "productLabel": "CHECK LAB",
+    "logo": "assets/logo.svg",
+    "favicon": "assets/logo.svg",
+    "footer": {
+      "company": "Check Lab",
+      "url": "https://github.com/leading-playground/jedchecker/tree/main/site#readme",
+      "credit": "· Independent JED Checker demo. Choose Site to download a sample ZIP."
+    },
+    "colors": {
+      "dark": {
+        "header-start": "#201d40",
+        "header-end": "#36235d",
+        "focus": "#bdf5dc"
+      },
+      "light": {
+        "header-start": "#f2efff",
+        "header-end": "#e3f7f1",
+        "focus": "#4b318b"
+      }
+    }
+  },
+  "features": {
+    "launchMedia": false,
+    "deployments": false,
+    "editor": false,
+    "database": false,
+    "settings": false,
+    "repositoryLinks": false,
+    "guides": false,
+    "backups": false,
+    "upload": false,
+    "download": false,
+    "credentials": false,
+    "share": false,
+    "mail": false,
+    "phpVersion": false,
+    "joomlaVersion": false,
+    "phpSettings": false
+  },
+  "defaults": {
+    "phpVersion": "8.4",
+    "immediate": true,
+    "toolbarReset": true
+  }
+}
